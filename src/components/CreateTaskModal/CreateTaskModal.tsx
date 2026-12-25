@@ -12,7 +12,7 @@ export const CreateTaskModal = ({ isOpen, onClose }: CreateTaskModalProps) => {
 	const [title, setTitle] = useState('')
 
 	const handleAddTask = () => {
-		if (title.trim().length < 0) return
+		if (title.trim().length <= 0) return
 
 		const newTask: TaskType = {
 			id: Date.now().toString(),
