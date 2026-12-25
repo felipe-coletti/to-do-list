@@ -2,7 +2,7 @@ import { useState } from 'react'
 import type { ActionType, TaskListProps } from './TaskList.types'
 import styles from './TaskList.module.css'
 import { useTasks } from '../../context/TaskContext'
-import type { Task } from '../../types/task.types'
+import type { TaskType } from '../../types/task.types'
 import { Button } from '../Button'
 import { ButtonGroup } from '../ButtonGroup'
 import { Checkbox } from '../Checkbox'
@@ -33,7 +33,7 @@ export const TaskList = ({ data }: TaskListProps) => {
 	return data.length > 0 ? (
 		<ul className={styles.taskList}>
 			{data.map((id, i) => {
-				const task: Task = getTaskById(id)!
+				const task: TaskType = getTaskById(id)!
 
 				return (
 					<li className={styles.task} key={task.id}>

@@ -1,6 +1,6 @@
 import { createContext, useContext } from 'react'
 
-export const ModalContext = createContext(null)
+export const ModalContext = createContext<{ onClose: () => void } | null>(null)
 
 export function useModalContext() {
     const context = useContext(ModalContext)
